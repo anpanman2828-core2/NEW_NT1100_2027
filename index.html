@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2027年型Honda NT1100を想定した先進機能のコンセプト紹介ページ。ACC、電動スクリーン、電動ランディングギア、車高自動調整、ウォーキングモード、転倒防止機能などを図解します。">
+  <title>2027予想 Honda NT1100｜先進ツーリング機能コンセプト</title>
+  <style>
+    :root {
+      --bg: #eef1f4;
+      --panel: #ffffff;
+      --ink: #171a1d;
+      --muted: #5f6872;
+      --accent: #b40014;
+      --line: #d9dee4;
+      --nav: #11161c;
+      --shadow: 0 12px 34px rgba(16, 24, 40, .10);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      line-height: 1.75;
+    }
+    a { color: inherit; }
+    img { max-width: 100%; height: auto; display: block; }
+    .hero {
+      min-height: 68vh;
+      display: grid;
+      place-items: center;
+      padding: 72px 20px;
+      color: #fff;
+      background:
+        linear-gradient(120deg, rgba(7,12,18,.92), rgba(7,12,18,.52)),
+        url("assets/07_stability_assist.png") center 12% / cover no-repeat;
+    }
+    .hero-inner { width: min(1100px, 100%); }
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 6px 12px;
+      border: 1px solid rgba(255,255,255,.38);
+      border-radius: 999px;
+      font-size: .82rem;
+      letter-spacing: .08em;
+      backdrop-filter: blur(8px);
+    }
+    h1 {
+      margin: 0;
+      max-width: 920px;
+      font-size: clamp(2.2rem, 6vw, 5.1rem);
+      line-height: 1.08;
+      letter-spacing: -.035em;
+    }
+    .hero p {
+      max-width: 760px;
+      margin: 22px 0 0;
+      font-size: clamp(1rem, 2.1vw, 1.25rem);
+      color: rgba(255,255,255,.88);
+    }
+    .notice {
+      margin-top: 28px;
+      padding: 14px 16px;
+      border-left: 4px solid #ff334f;
+      background: rgba(0,0,0,.38);
+      border-radius: 0 10px 10px 0;
+      max-width: 780px;
+      font-size: .94rem;
+    }
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(17,22,28,.94);
+      border-bottom: 1px solid rgba(255,255,255,.12);
+      backdrop-filter: blur(12px);
+    }
+    .nav {
+      width: min(1180px, 100%);
+      margin: auto;
+      padding: 10px 16px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+    .nav a {
+      flex: 0 0 auto;
+      text-decoration: none;
+      color: #fff;
+      font-size: .86rem;
+      padding: 8px 12px;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 999px;
+    }
+    .nav a:hover { background: var(--accent); border-color: var(--accent); }
+    main {
+      width: min(1180px, calc(100% - 28px));
+      margin: 42px auto 80px;
+    }
+    .intro {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 22px;
+      margin-bottom: 34px;
+    }
+    .intro > div {
+      background: var(--panel);
+      padding: 28px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .intro h2 { margin-top: 0; line-height: 1.25; }
+    .feature {
+      scroll-margin-top: 80px;
+      margin: 28px 0;
+      background: var(--panel);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .feature-head {
+      display: grid;
+      grid-template-columns: 72px 1fr;
+      align-items: center;
+      gap: 18px;
+      padding: 24px 28px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .num {
+      display: grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 1.35rem;
+      font-weight: 800;
+    }
+    .feature h2 { margin: 0 0 4px; line-height: 1.25; }
+    .feature-head p { margin: 0; color: var(--muted); }
+    .feature-media { padding: 18px; background: #f7f8fa; }
+    .feature-media img {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid #e2e6ea;
+      background: #fff;
+    }
+    .feature-copy {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding: 4px 28px 28px;
+    }
+    .feature-copy div {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: #fff;
+    }
+    .feature-copy strong { display: block; margin-bottom: 5px; }
+    .feature-copy p { margin: 0; color: var(--muted); font-size: .94rem; }
+    footer {
+      padding: 34px 20px 54px;
+      background: var(--nav);
+      color: rgba(255,255,255,.78);
+      text-align: center;
+      font-size: .9rem;
+    }
+    footer strong { color: #fff; }
+    @media (max-width: 760px) {
+      .hero { min-height: 58vh; padding: 54px 18px; background-position: 58% top; }
+      .intro { grid-template-columns: 1fr; }
+      .feature-head { grid-template-columns: 54px 1fr; padding: 20px 18px 15px; gap: 12px; }
+      .num { width: 46px; height: 46px; font-size: 1.05rem; }
+      .feature-copy { grid-template-columns: 1fr; padding: 0 18px 20px; }
+      .feature-media { padding: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">FUTURE TOURING CONCEPT</span>
+      <h1>2027予想<br>Honda NT1100</h1>
+      <p>長距離ツーリングの快適性と、低速時・緊急時の安心感を高める先進機能を、コンセプト図としてまとめました。</p>
+      <div class="notice"><strong>ご注意：</strong>本ページは個人による将来予想・コンセプト提案です。Hondaの公式発表、実在する製品仕様、発売予定を示すものではありません。</div>
+    </div>
+  </header>
+
+  <div class="nav-wrap" aria-label="ページ内ナビゲーション">
+    <nav class="nav">
+      <a href="#acc">ACC</a>
+      <a href="#screen">電動スクリーン</a>
+      <a href="#light">アダプティブライト</a>
+      <a href="#gear">電動ランディングギア</a>
+      <a href="#suspension">車高自動調整</a>
+      <a href="#walking">ウォーキングモード</a>
+      <a href="#stability">転倒防止機能</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="intro">
+      <div>
+        <h2>重い大型ツアラーを、もっと安心して扱える方向へ</h2>
+        <p>高速道路では疲労を減らし、駐車場や坂道では取り回しを助け、突然の路面変化では車体の安定化を支援する──そんな次世代ツアラー像を描いています。</p>
+      </div>
+      <div>
+        <h2>掲載内容</h2>
+        <p>各項目は、機能の狙い、想定される作動方法、操作イメージ、センサーや制御の考え方を1枚の詳細図に整理しています。</p>
+      </div>
+    </section>
+
+    <section class="feature" id="acc">
+      <div class="feature-head"><span class="num">01</span><div><h2>レーダーセンサー／ACC</h2><p>先行車との距離を検知し、速度を自動調整。</p></div></div>
+      <div class="feature-media"><img loading="lazy" src="assets/01_acc.png" alt="レーダーセンサーとアダプティブクルーズコントロールの詳細説明図"></div>
+      <div class="feature-copy"><div><strong>検知</strong><p>前方車両との距離と相対速度を常時監視します。</p></div><div><strong>追従</strong><p>設定車速と車間距離を保つように加減速を支援します。</p></div><div><strong>目的</strong><p>高速巡航時の操作負担と疲労の軽減を狙います。</p></div></div>
+    </section>
+
+    <section class="feature" id="screen">
+      <div class="feature-head"><span class="num">02</span><div><h2>電動スクリーン</h2><p>走行状況に応じて防風性能と視界を調整。</p></div></div>
+      <div class="feature-media"><img loading="lazy" src="assets/02_electric_screen.png" alt="電動スクリーンの高さ調整機構と操作方法の詳細説明図"></div>
+      <div class="feature-copy"><div><strong>高速走行</strong><p>スクリーンを上げて風圧を軽減します。</p></div><div><strong>市街地</strong><p>低い位置にして前方視界と開放感を確保します。</p></div><div><strong>操作</strong><p>ハンドルスイッチから段階的に調整する想定です。</p></div></div>
+    </section>
+
+    <section class="feature" id="light">
+      <div class="feature-head"><span class="num">03</span><div><h2>アダプティブライト＆コーナリングライト</h2><p>車体姿勢と進行方向に合わせて照射範囲を最適化。</p></div></div>
+      <div class="feature-media"><img loading="lazy" src="assets/03_adaptive_light.png" alt="アダプティブライトとコーナリングライトの作動イメージ"></div>
+      <div class="feature-copy"><div><strong>自動配光</strong><p>周囲の明るさや前走車を考慮して光量を調整します。</p></div><div><strong>旋回照射</strong><p>カーブの内側を照らし、進行方向の視認性を高めます。</p></div><div><strong>夜間安全</strong><p>暗所での危険発見を早めることを目指します。</p></div></div>
+    </section>
+
+    <section class="feature" id="gear">
+      <div class="feature-head"><span class="num">04</span><div><h2>電動ランディングギア</h2><p>後輪左右の小型車輪が停車・低速時に展開。</p></div></div>
+      <div class="feature-media"><img loading="lazy" src="assets/04_landing_gear.png" alt="後輪左右に配置した電動ランディングギアの詳細説明図"></div>
+      <div class="feature-copy"><div><strong>展開</strong><p>停止直前や低速時に左右の補助輪を電動で下げます。</p></div><div><strong>格納</strong><p>発進を検知するとスイングアーム付近へ収納します。</p></div><div><strong>効果</strong><p>立ちごけや足つき不安の軽減を狙います。</p></div></div>
+    </section>
+
+    <section class="feature" id="suspension">
+      <div class="feature-head"><span class="num">05</span><div><h2>車高自動調整サスペンション</h2><p>停止時は低く、走行時は安定性を重視した車高へ。</p></div></div>
+      <div class="feature-media"><img loading="lazy" src="assets/05_height_suspension.png" alt="車高自動調整サスペンションの動作と構成部品の詳細説明図"></div>
+      <div class="feature-copy"><div><strong>停車時</strong><p>車高を下げ、足つき性を向上させます。</p></div><div><strong>走行時</strong><p>速度や荷重に応じて標準車高へ自動復帰します。</p></div><div><strong>電子制御</strong><p>プリロードや減衰特性も連携制御する想定です。</p></div></div>
+    </section>
+
+    <section class="feature" id="walking">
+      <div class="feature-head"><span class="num">06</span><div><h2>ウォーキングモード</h2><p>微速前進・後退で駐車や坂道の取り回しを支援。</p></div></div>
+      <div class="feature-media"><img loading="lazy" src="assets/06_walking_mode.png" alt="ウォーキングモードの操作方法と使用場面の詳細説明図"></div>
+      <div class="feature-copy"><div><strong>前進・後退</strong><p>スイッチ操作で歩く程度の速度に制御します。</p></div><div><strong>低速安定</strong><p>ランディングギアと連携して車体を支えます。</p></div><div><strong>使用場面</strong><p>狭い駐車場、傾斜地、ガレージでの移動を想定しています。</p></div></div>
+    </section>
+
+    <section class="feature" id="stability">
+      <div class="feature-head"><span class="num">07</span><div><h2>転倒防止機能／スタビリティアシスト</h2><p>急激なグリップ低下を検知し、操舵・スロットル・ブレーキを統合制御。</p></div></div>
+      <div class="feature-media"><img loading="lazy" src="assets/07_stability_assist.png" alt="砂浮き、水濡れ、部分凍結などでの転倒防止機能の詳細説明図"></div>
+      <div class="feature-copy"><div><strong>危険検知</strong><p>前後輪の滑り、車体姿勢、旋回状態をセンサーで解析します。</p></div><div><strong>統合制御</strong><p>自動操舵、出力調整、前後ブレーキ制御を瞬時に組み合わせます。</p></div><div><strong>限界</strong><p>あくまで運転支援であり、路面状況や速度によって回避できない場合があります。</p></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>2027 Honda NT1100 Future Concept</strong></p>
+    <p>本ページの画像・機能・数値はすべてコンセプト表現です。Honda Motor Co., Ltd.とは関係ありません。</p>
+  </footer>
+</body>
+</html>
